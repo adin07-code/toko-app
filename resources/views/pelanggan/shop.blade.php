@@ -261,7 +261,7 @@
 
     <!-- Floating WhatsApp Button -->
     <div id="waContainer">
-        <a href="https://wa.me/6282213066810" target="_blank" class="floating-wa-btn" id="floatingWaBtn">
+        <a href="https://wa.me/6282220555247" target="_blank" class="floating-wa-btn" id="floatingWaBtn">
             <i class="fab fa-whatsapp"></i>
         </a>
     </div>
