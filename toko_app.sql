@@ -283,11 +283,8 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `name`, `email`, `photo`, `cover`, `email_verified_at`, `password`, `role`, `remember_token`, `created_at`, `updated_at`) VALUES
-(1, 'robbi', 'yourbold7@gmail.com', NULL, NULL, NULL, '$2y$12$HMX/lOef6RanQ8Hu.hHdcecxX4/j1LPMC0q6yQfdtwTE7qI7oEO/S', 'admin', NULL, '2026-08-31 12:10:10', '2026-08-31 23:29:58'),
-(2, 'Admin', 'admin@example.com', NULL, NULL, NULL, '$2y$12$jhrMGQu4fvETOfjVJXTgruzILK7I6AK6rxkL1avl4cHgdOEHT7mXm', 'admin', 'H8wm6QEMZMGYop4ES8n6oyvThNNzrpNPGpBXkuiZweDqMEojFaAVyzj2aBWh', '2026-08-31 20:18:15', '2026-08-31 20:18:15'),
-(3, 'KENZO YT', 'robbyc_andres@gmail.com', NULL, NULL, NULL, '$2y$12$6twapdbKONmQDp1TP0LH5uRvfd4zvdnRVEA02tlzDmo1Ab4ROaGki', 'pelanggan', NULL, '2026-08-31 23:49:52', '2026-08-31 23:49:52'),
-(4, 'robbi', 'kenxo@gmail.com', NULL, NULL, NULL, '$2y$12$y6qlcLhoH86eW2H50F/iE.7tRsRLJUJSZvoycnunH6lTxmMzrJrLy', 'admin', NULL, '2026-08-31 23:57:44', '2026-09-01 00:22:36'),
-(6, 'Super Admin', 'admin@tokokembangtahu66.com', NULL, NULL, NULL, '$2y$12$TWdV/YA3UmxO4ql32cXqLuLortUDwZLAjy080dGpsEJTxZSTXLxoG', 'admin', NULL, '2026-09-01 00:38:36', '2026-09-01 00:38:36');
+(1, 'Admin Demo', 'admin@example.com', NULL, NULL, NULL, '$2y$12$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin', NULL, '2026-08-31 12:00:00', '2026-08-31 12:00:00'),
+(2, 'Pelanggan Demo', 'pelanggan@example.com', NULL, NULL, NULL, '$2y$12$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'pelanggan', NULL, '2026-08-31 12:00:00', '2026-08-31 12:00:00');
 
 --
 -- Indexes for dumped tables
