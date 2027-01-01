@@ -10,11 +10,19 @@ class PaymentCallbackController extends Controller
 {
     public function receive(Request $request)
     {
-        $serverKey = config('services.midtrans.server_key');
-        
-        $hashed = hash("sha512", $request->order_id . $request->status_code . $request->gross_amount . $serverKey);
-        
-        if ($hashed == $request->signature_key) {
+        $serverKey = trim((string) config('services.midtrans.server_key', ''));
+        if ($serverKey === '') {
+            return response()->json(['message' => 'Midtrans server key not configured'], 503);
+        }
+
+        $signatureKey = (string) $request->input('signature_key', '');
+        if ($signatureKey === '') {
+            return response()->json(['message' => 'Missing signature'], 403);
+        }
+
+        $hashed = hash('sha512', $request->order_id . $request->status_code . $request->gross_amount . $serverKey);
+
+        if (hash_equals($hashed, $signatureKey)) {
             $transaction = Transaction::where('kode_transaksi', $request->order_id)->first();
             
             if ($transaction) {

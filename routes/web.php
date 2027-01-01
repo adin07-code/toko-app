@@ -84,9 +84,5 @@ Route::middleware(['auth'])->prefix('admin')->name('admin.')->group(function () 
     // Logout
     Route::post('/logout', [AdminAuthController::class, 'logout'])->name('logout');
 });
-Route::get('/setup-db-2026', function() {
-    \Artisan::call('migrate:fresh', ['--seed' => true, '--force' => true]);
-    return "Database has been refreshed and seeded successfully.";
-});
 
 
