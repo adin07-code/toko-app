@@ -62,8 +62,8 @@
 
     /* RESPONSIVE DESKTOP LAYOUT */
     @media (min-width: 768px) {
-        .grab-header { height: 340px; background-attachment: fixed; }
-        .grab-store-card { max-width: 900px; margin: -80px auto 30px auto; border-radius: 24px; padding: 30px; }
+        .grab-header { height: 260px; background-position: center center; background-size: cover; }
+        .grab-store-card { max-width: 900px; margin: -64px auto 30px auto; border-radius: 24px; padding: 30px; }
         .grab-menu-section { max-width: 900px; margin: 0 auto 40px auto; background: transparent; padding-top: 0; }
         .menu-section-title { padding: 25px 0 15px 0; font-size: 1.3rem; }
         .grab-list-container { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; padding: 0; background: transparent; border: none; }
@@ -73,8 +73,9 @@
         .grab-item-title { font-size: 1.15rem; }
         .grab-item-desc { font-size: 0.85rem; -webkit-line-clamp: 3; }
         #cart-bar > div { max-width: 900px; margin: 0 auto; border-radius: 16px 16px 0 0; }
-        .floating-menu-btn { bottom: 40px; }
-        #waContainer { bottom: 40px; right: 40px; }
+        .floating-menu-btn { bottom: 28px; left: 28px; transform: none; }
+        .floating-menu-btn:active { transform: scale(0.95); }
+        #waContainer { bottom: 28px; right: 28px; }
         .modal-dialog { max-width: 400px; margin: 10vh auto; }
     }
 </style>
@@ -221,7 +222,7 @@
     </div>
     
     <div class="offcanvas-body p-0 flex-grow-1" style="overflow-y: auto;">
-        <img id="detail-img" src="" class="w-100 d-none" style="height: 300px; object-fit: cover; background: #FFFFFF;">
+        <img id="detail-img" class="w-100 d-none" alt="Detail Produk" style="height: 300px; object-fit: cover; background: #FFFFFF;">
         <div id="detail-img-placeholder" class="w-100 align-items-center justify-content-center text-muted d-none" style="height: 300px; background: #F3F4F6;">
             <i class="fas fa-image fa-4x opacity-25"></i>
         </div>
